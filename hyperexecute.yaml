@@ -21,19 +21,10 @@ env:
   TRACE_MODE: "on"
   PROJECT_NAME: "Playwright-TestMu-Demo"
   BASE_URL: "https://www.testmuai.com/selenium-playground/"
-  # Secrets are stored in the HyperExecute dashboard and referenced here by name.
-  # The spec does not read these; they show how a secret reaches the test environment.
+  # Secret Management: secrets stored in HyperExecute Vault, injected via ${{.secrets.<KEY>}}
   API_PASSWORD: "${{.secrets.API_PASSWORD}}"
   MY_SECRET_TOKEN: "${{.secrets.MY_SECRET_TOKEN}}"
-
-  # --- THE MAGIC FIX ---
-  # This environment variable tells the HyperExecute Agent to automatically 
-  # bridge Playwright's CDP session to the Web Automation Dashboard!
   LT_ENABLE_PLAYWRIGHT_TELEMETRY: "true"
-
-secrets:
-  MY_SECRET_TOKEN:
-  API_PASSWORD:
 
 pre:
   - npm ci
