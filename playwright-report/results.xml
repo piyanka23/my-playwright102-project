@@ -1,0 +1,31 @@
+<testsuites id="" name="" tests="3" failures="0" skipped="0" errors="0" time="29.146996">
+<testsuite name="testmu.spec.ts" timestamp="2026-12-09T19:05:54.045Z" hostname="chromium" tests="3" failures="0" skipped="0" time="37.242" errors="0">
+<testcase name="TestMu AI Selenium Playground Scenarios › Test Scenario 1: should validate message input and display" classname="testmu.spec.ts" time="10.732">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\testmu-TestMu-AI-Selenium--f5ee0-e-message-input-and-display-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|..\test-results\testmu-TestMu-AI-Selenium--f5ee0-e-message-input-and-display-chromium\video.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TestMu AI Selenium Playground Scenarios › Test Scenario 2: should drag slider to value 95" classname="testmu.spec.ts" time="12.422">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\testmu-TestMu-AI-Selenium--3534c-uld-drag-slider-to-value-95-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|..\test-results\testmu-TestMu-AI-Selenium--3534c-uld-drag-slider-to-value-95-chromium\video.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TestMu AI Selenium Playground Scenarios › Test Scenario 3: should validate form submission with required fields" classname="testmu.spec.ts" time="14.088">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\testmu-TestMu-AI-Selenium--b2a6a-ission-with-required-fields-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|..\test-results\testmu-TestMu-AI-Selenium--b2a6a-ission-with-required-fields-chromium\video.webm]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

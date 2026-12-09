@@ -5,9 +5,8 @@
 # Dependencies
 node_modules/
 
-# Generated test output
-test-results/
-playwright-report/
+# Dependencies are ignored but test output is committed for submission
+node_modules/
 
 # HyperExecute CLI binary and logs
 hyperexecute.exe
