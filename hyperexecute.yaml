@@ -22,8 +22,8 @@ env:
   PROJECT_NAME: "Playwright-TestMu-Demo"
   BASE_URL: "https://www.testmuai.com/selenium-playground/"
   # Secret Management: secrets stored in HyperExecute Vault, injected via ${{.secrets.<KEY>}}
-  API_PASSWORD: "${{.secrets.API_PASSWORD}}"
-  MY_SECRET_TOKEN: "${{.secrets.MY_SECRET_TOKEN}}"
+  # API_PASSWORD: "${{.secrets.API_PASSWORD}}"
+  # MY_SECRET_TOKEN: "${{.secrets.MY_SECRET_TOKEN}}"
   LT_ENABLE_PLAYWRIGHT_TELEMETRY: "true"
 
 pre:
