@@ -11,4 +11,6 @@ playwright-report/
 
 # HyperExecute CLI binary and logs
 hyperexecute.exe
+hyperexecute.exe.old
+hyperexecuteupdate
 hyperexecute-cli.log
