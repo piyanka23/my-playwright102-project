@@ -18,9 +18,14 @@ matrix:
 
 env:
   NODE_ENV: testing
+  TRACE_MODE: "on"
   PROJECT_NAME: "Playwright-TestMu-Demo"
-  BASE_URL: "https://www.lambdatest.com/selenium-playground/"
-  
+  BASE_URL: "https://www.testmuai.com/selenium-playground/"
+  # Secrets are stored in the HyperExecute dashboard and referenced here by name.
+  # The spec does not read these; they show how a secret reaches the test environment.
+  API_PASSWORD: "${{.secrets.API_PASSWORD}}"
+  MY_SECRET_TOKEN: "${{.secrets.MY_SECRET_TOKEN}}"
+
   # --- THE MAGIC FIX ---
   # This environment variable tells the HyperExecute Agent to automatically 
   # bridge Playwright's CDP session to the Web Automation Dashboard!
@@ -55,11 +60,9 @@ reports:
 
 mergeArtifacts: true
 uploadArtefacts:
-  - name: Playwright-Reports
+  - name: Playwright-All-Artifacts
     path:
       - playwright-report/**
-  - name: Playwright-Test-Results
-    path:
       - test-results/**
 
 jobLabel:

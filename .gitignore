@@ -1,0 +1,16 @@
+# Secrets and local config
+.env
+.env.*
+
+# Dependencies
+node_modules/
+
+# Generated test output
+test-results/
+playwright-report/
+
+# HyperExecute CLI binary and logs
+hyperexecute.exe
+hyperexecute.exe.old
+hyperexecuteupdate
+hyperexecute-cli.log
