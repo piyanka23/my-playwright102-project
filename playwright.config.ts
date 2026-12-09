@@ -20,7 +20,7 @@ export default defineConfig({
     viewport: { width: 1280, height: 720 },
     screenshot: 'on',
     video: 'on',
-    trace: 'on',
+    trace: 'retain-on-failure',
     baseURL: process.env.BASE_URL ?? 'https://www.lambdatest.com/selenium-playground/',
     // NO connectOptions here. HyperExecute will handle the bridge.
   },
