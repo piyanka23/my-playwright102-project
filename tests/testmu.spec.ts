@@ -20,10 +20,12 @@ test.describe('TestMu AI Selenium Playground Scenarios', () => {
     const messageText = 'Welcome to TestMu AI';
 
     // 5. Enter the variable in the "Enter Message" text box
-    await page.getByRole('textbox', { name: 'Please enter your Message', exact: true }).fill(messageText);
+    const msgInput = page.getByRole('textbox', { name: 'Please enter your Message', exact: true });
+    await msgInput.fill(messageText);
+    await expect(msgInput).toHaveValue(messageText);
 
     // 6. Click "Get Checked Value"
-    await page.locator('#showInput').click();
+    await page.getByRole('button', { name: 'Get Checked Value' }).click();
 
     // 7. Validate the same message is shown under "Your Message:"
     await expect(page.locator('#message')).toHaveText(messageText);
