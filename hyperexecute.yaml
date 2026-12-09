@@ -18,6 +18,7 @@ matrix:
 
 env:
   NODE_ENV: testing
+  TRACE_MODE: "on"
   PROJECT_NAME: "Playwright-TestMu-Demo"
   BASE_URL: "https://www.testmuai.com/selenium-playground/"
   # Secrets are stored in the HyperExecute dashboard and referenced here by name.

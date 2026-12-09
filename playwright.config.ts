@@ -20,7 +20,8 @@ export default defineConfig({
     viewport: { width: 1280, height: 720 },
     screenshot: 'on',
     video: 'on',
-    trace: 'retain-on-failure',
+    // TRACE_MODE is set to "on" in hyperexecute.yaml so grid runs keep network and console logs
+    trace: (process.env.TRACE_MODE as 'on' | 'retain-on-failure' | undefined) ?? 'retain-on-failure',
     baseURL: process.env.BASE_URL ?? 'https://www.lambdatest.com/selenium-playground/',
     // NO connectOptions here. HyperExecute will handle the bridge.
   },
