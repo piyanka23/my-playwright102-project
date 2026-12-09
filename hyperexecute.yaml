@@ -60,11 +60,9 @@ reports:
 
 mergeArtifacts: true
 uploadArtefacts:
-  - name: Playwright-Reports
+  - name: Playwright-All-Artifacts
     path:
       - playwright-report/**
-  - name: Playwright-Test-Results
-    path:
       - test-results/**
 
 jobLabel:
